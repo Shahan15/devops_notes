@@ -62,3 +62,12 @@ This is a Service. This automatically provisions an external load balancer from 
 
 ##### Cluster IP demo 
 
+![[Screenshot 2026-12-14 at 12.57.40.png|465]]
+
+Key things to recall: 
+- ClusterIP - This is a private IP inside the cluster so other pods/services inside the cluster can reach it
+- 
+
+
+
+we made a .yaml file with the deployment above it and then this Service below

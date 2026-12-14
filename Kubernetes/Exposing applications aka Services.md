@@ -66,9 +66,19 @@ This is a Service. This automatically provisions an external load balancer from 
 
 Key things to recall: 
 - Pod - Smallest Unit you can run. This is a wrapper around one or more containers. 
+- Service - This is like an ALB. a Kubernetes Service is a networking object that keeps track of which pods are alive right now and forwards traffic to them. 
 - ClusterIP - This is a private IP inside the cluster so other pods/services inside the cluster can reach it
 - Deployment - this is a manager that keeps your pods in the state you specify it for
 
 
+we made a .yaml file with the deployment above it and then this Service below. 
 
-we made a .yaml file with the deployment above it and then this Service below
+then we ran: `kubectl port-forward svc/nginx-svc 8080:80` 
+	because nginx-svc is a ClusterIP service, its only reachable within the Kubernetes Cluster. 
+	**`LOCAL_PORT:REMOTE_PORT`** (`8080:80`).
+
+8080 is the port you open to listen on locally and then port 80 is where you connect it on the remote kubernetes service.
+
+`kubectl` is listening on your local port **`8080`** and sends that traffic over the tunnel to remote port **`80`** on `nginx-svc`.
+
+If you wrote `80:8080`, `kubectl` would try to bind **local port `80`** on your MacBook and forward it to **remote port `8080`

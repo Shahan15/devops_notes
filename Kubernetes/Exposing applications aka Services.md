@@ -82,3 +82,19 @@ then we ran: `kubectl port-forward svc/nginx-svc 8080:80`
 `kubectl` is listening on your local port **`8080`** and sends that traffic over the tunnel to remote port **`80`** on `nginx-svc`.
 
 If you wrote `80:8080`, `kubectl` would try to bind **local port `80`** on your MacBook and forward it to **remote port `8080`
+
+
+if we set ClusterIP to 'None' we are creating a **Headless Service** then the service will return the Pods IP address. 
+
+##### ExternalName Services 
+
+A special Service type that maps a Kubernetes DNS name to an external DNS Name 
+
+
+![[Screenshot 2026-12-14 at 15.28.42.png|398]]![[Screenshot 2026-12-14 at 15.27.54.png|436]]
+
+##### Pods Networking Model - Flat
+
+Every Pod in Kubernetes gets its own IP address and can directly communicate with any other Pod without NAT. --> This is called a ***Flat Networking Model*** 
+
+![[Screenshot 2026-12-14 at 15.31.06.png|484]]

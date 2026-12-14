@@ -23,7 +23,7 @@ When you create a service with Cluster IP Kubernetes gives it a unique internal 
 
 ##### Node Ports 
 
-Thos builds upon Cluster IP and exposes your application to external traffic outside the cluster. It opens a Static port across every single worker node's IP address. Its also used when you dont need the full power of a load balancer
+These builds upon Cluster IP and exposes your application to external traffic outside the cluster. It opens a Static port across every single worker node's IP address. Its also used when you don't need the full power of a load balancer
 
 |**Port Field**|**YAML Key**|**What It Is**|**Who Uses It**|
 |---|---|---|---|
@@ -58,3 +58,7 @@ The Service Load Balances the request and forwards it to the **Container Port (`
 ##### Load balancer 
 
 This is a Service. This automatically provisions an external load balancer from a cloud provider. This will distribute traffic between your Pods. 
+
+
+##### Cluster IP demo 
+

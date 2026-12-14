@@ -65,8 +65,9 @@ This is a Service. This automatically provisions an external load balancer from 
 ![[Screenshot 2026-12-14 at 12.57.40.png|465]]
 
 Key things to recall: 
+- Pod - Smallest Unit you can run. This is a wrapper around one or more containers. 
 - ClusterIP - This is a private IP inside the cluster so other pods/services inside the cluster can reach it
-- 
+- Deployment - this is a manager that keeps your pods in the state you specify it for
 
 
 

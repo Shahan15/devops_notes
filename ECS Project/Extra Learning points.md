@@ -1,4 +1,19 @@
 
+
+
+##### Go Build Command 
+
+Docker go application build command
+
+```Docker
+RUN CGO_ENABLED=0 go build -o /app/gatus .
+```
+
+- RUN - Dockerfile instruction 
+- `CGO_ENABLED=0` - Disables cgo which forces a pure Go build so the binary doesnt depend on C libraries. 
+- `go build` - Compiles into binary executable
+- -o /app/gatus - Sets the output file path and name
+- `.` - Tells Go which package to build: the one in the current `WORKDIR`
 #### Cache Mounts
 
 By default, a docker container is isolated. it doesn't have access to your hard drive. Also docker containers are ephemeral (temporary). So when a specific step in the `Dockerfile` is run, the temporary container instance is deleted and any temporary files are thrown away. 
@@ -10,6 +25,7 @@ a **Mount** is a bridge between these isolated instances and your hard drive. Wh
 When we run Go application. the code is compiled. it translates every line and saves these files (called `.a` files) into a local folder called `Compiler Cache` 
 
 So when we run it a second time, with a mount attached - like for example if we change a print statement or something. Docker checks the local hard-drive sees the compiled code and packages and sees these haven't changed. so it uses that. 
+
 
 
 #### AWS networking/Infrastructure how it all ties together

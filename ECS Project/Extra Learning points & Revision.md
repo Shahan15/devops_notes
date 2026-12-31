@@ -123,3 +123,7 @@ When we create a VPC or subnets we assign it a CIDR block
 ![[Screenshot 2026-12-31 at 13.50.52.png|341]]
 
 what does this actually mean? 
+
+Well the /16 means the first 16 bits are the Network path address. 
+Now what does this mean?
+	 Well

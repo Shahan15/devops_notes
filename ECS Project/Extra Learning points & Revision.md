@@ -126,4 +126,5 @@ what does this actually mean?
 
 Well the /16 means the first 16 bits are the Network path address. 
 Now what does this mean?
-	 Well
+
+the lower the number the more available addresses

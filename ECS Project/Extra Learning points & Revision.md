@@ -1,6 +1,4 @@
 
-
-
 ##### Go Build Command 
 
 Docker go application build command
@@ -108,7 +106,6 @@ So lets say my EC2 instance is in my private subnet. i want it to send some data
 Every packet looks at its subnet Route Table and sees where the subnet can/is able to route data to. 
 
 
-
 ##### IAM 
 
 IAM encompasses IAM Roles and IAM Users - Users is actual users for humans to use with set permissions. 
@@ -119,6 +116,10 @@ when we make an IAM Role - this is empty and useless till we attach a policy whi
 	 so we create the role --> Create the policy --> attach the policy. 
 
 
+##### CIDR
 
+When we create a VPC or subnets we assign it a CIDR block 
 
+![[Screenshot 2026-12-31 at 13.50.52.png|341]]
 
+what does this actually mean? 
